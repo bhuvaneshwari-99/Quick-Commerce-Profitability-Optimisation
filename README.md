@@ -1,4 +1,4 @@
-# 📊 Margin Console: Quick-Commerce Profitability Optimisation
+# 📊 Quick-Commerce Profitability Optimisation
 
 **An End-to-End Data Analytics Project using Databricks SQL, Python, Statistics, Machine Learning and Power BI**
 
