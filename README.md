@@ -202,6 +202,11 @@ I therefore checked data quality before calculating profitability KPIs or buildi
 
 # 💻 6. SQL Analysis Using Databricks [Databricks](https://dbc-1e760aee-5fbd.cloud.databricks.com/editor/queries/2106386054437119?o=7474658369276582)
 
+
+<img width="1911" height="963" alt="Screenshot 2026-11-29 164016" src="https://github.com/user-attachments/assets/4fec3c37-8bef-4574-b0e7-c697e98e255c" />
+
+
+
 Databricks was used as the SQL environment for analysing the quick-commerce dataset.
 
 I worked with SQL queries to transform raw order information into business insights.
