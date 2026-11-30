@@ -1,0 +1,26 @@
+
+# Data analysis
+pandas
+numpy
+scipy
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+
+# Jupyter notebooks
+jupyter
+ipykernel
+
+# Database connectivity
+sqlalchemy
+psycopg2-binary
+
+# Dashboard / application
+streamlit
+
+# Excel support
+openpyxl
