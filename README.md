@@ -1,5 +1,5 @@
 # 📊 Quick-Commerce Profitability Optimisation
-
+ 
 **An End-to-End Data Analytics Project using Databricks SQL, Python, Statistics, Machine Learning and Power BI**
 
 > Analysing nearly one million quick-commerce orders to understand profitability, identify loss-making patterns and recommend data-driven business strategies.
