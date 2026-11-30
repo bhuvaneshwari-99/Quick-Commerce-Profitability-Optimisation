@@ -807,7 +807,7 @@ Upload or access the dataset in your Databricks workspace, create a table or tem
 Open the `.pbix` file and connect it to the exported analysis datasets if required.
 
 ---
-## 10. Recommended Business Experiments  [recommendation](https://docs.google.com/document/d/1gVXg_Byyd7G2JcwUhjPKD61ATJvl4vOqddtdcDvMwmQ/edit?usp=sharing)
+## 10. Recommended Business Experiments [  [recommendation](https://docs.google.com/document/d/1gVXg_Byyd7G2JcwUhjPKD61ATJvl4vOqddtdcDvMwmQ/edit?usp=sharing)   ]
 
 Based on the profitability analysis, the following business experiments are proposed to reduce order-level losses and improve contribution margins.
 
