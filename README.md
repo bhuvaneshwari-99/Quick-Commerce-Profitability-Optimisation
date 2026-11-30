@@ -807,6 +807,34 @@ Upload or access the dataset in your Databricks workspace, create a table or tem
 Open the `.pbix` file and connect it to the exported analysis datasets if required.
 
 ---
+## 10. Recommended Business Experiments
+
+Based on the profitability analysis, the following business experiments are proposed to reduce order-level losses and improve contribution margins.
+
+| Experiment | Proposed Change | Success Metric |
+|---|---|---|
+| Minimum Order Value | Test a ₹299 minimum order threshold against the existing baseline | Average profit per order |
+| Distance-Based Delivery Fee | Test an additional ₹10–₹20 fee for longer-distance deliveries | Delivery cost recovery rate |
+| Discount Optimisation | Replace blanket discounts with targeted customer and order-based discounts | Profit after discounts |
+| Loss-Risk Identification | Flag orders with a predicted loss probability above 70% | Actual loss rate among flagged orders |
+| City-Level Optimisation | Identify high-loss cities and investigate delivery cost, distance and discount patterns | City-level loss percentage |
+
+### Expected Business Impact
+
+1. **Improve profitability:** Reduce orders that generate negative contribution margins.
+2. **Recover delivery costs:** Introduce distance-based pricing where operationally justified.
+3. **Optimise promotional spending:** Focus discounts on orders where they can generate profitable outcomes.
+4. **Enable proactive decisions:** Use risk scores to identify potentially loss-making orders.
+5. **Improve regional performance:** Develop city-specific pricing and operational strategies.
+
+### Experimentation Approach
+
+These recommendations are proposed business experiments, not implemented or validated interventions.
+
+Each experiment should be evaluated through an A/B test or controlled pilot, comparing results against a baseline before full-scale implementation.
+
+
+---
 
 # 👩‍💻 17. Author
 
