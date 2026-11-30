@@ -9,10 +9,8 @@ The dataset is used to analyse order profitability, delivery costs, discounts an
 ## 2. Dataset Source
 
 - **Dataset platform:** Kaggle (verify before publishing)
-- **Dataset name:** [Enter the exact dataset title]
-- **Dataset URL:** [Paste the original Kaggle URL]
-- **Author:** [Enter dataset creator]
-- **Licence:** [Enter the licence shown on the source page]
+- **Dataset name:** Quick_Commerce
+
 
 ## 3. Dataset Information
 
