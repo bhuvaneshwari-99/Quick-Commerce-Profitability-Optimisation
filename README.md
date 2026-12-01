@@ -836,7 +836,18 @@ Each experiment should be evaluated through an A/B test or controlled pilot, com
 
 ---
 
-# 👩‍💻 17. Author
+** AI-Assisted Development.** 
+
+I used ChatGPT, Claude and GitHub Copilot throughout the project for:
+- Writing and improving SQL and Python code.
+- Debugging errors and understanding technical concepts.
+- Exploring analytical approaches and interpreting results.
+- Improving project documentation and presentation.
+** My contribution** : I reviewed, tested and validated the AI-assisted outputs and made the final analytical and business decisions.
+
+---
+
+# 👩‍💻  Author
 
 **Bhuvaneshwari L.**
 
