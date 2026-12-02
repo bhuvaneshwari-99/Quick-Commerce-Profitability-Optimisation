@@ -225,12 +225,11 @@ The exact filenames and execution steps should match the files committed to this
 ## Conclusion
 
 This project helped me look beyond total revenue and examine what happens at the individual order level.
-
----
-<p align="center"><i>If you found this project useful, please give it a ⭐</i></p>
-
 The main finding is that low-value orders and longer delivery distances deserve closer attention, but the pricing simulation is not enough to prove that introducing a fee will improve real-world profitability.
 
 My next step would be to document the exact pricing rules, test customer-response assumptions and validate the recommendations through an A/B test.
 
 **Built as an end-to-end data analytics portfolio project using Python, SQL and Power BI.**
+
+---
+<p align="center"><i>If you found this project useful, please give it a ⭐</i></p>
