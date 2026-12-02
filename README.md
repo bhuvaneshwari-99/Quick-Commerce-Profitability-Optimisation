@@ -15,7 +15,7 @@ The goal was to identify where losses are concentrated and explore whether chang
 | Orders analysed | 947,752 |
 | Orders flagged as loss-making | 92,592 |
 | Loss-making order rate | 9.77% |
-| Total negative contribution | ₹42.23 lakh |
+| Total negative contribution | ₹42.23 crore |
 | Baseline total contribution | ₹45.21 crore |
 | Median break-even order value | ₹93.80 |
 
