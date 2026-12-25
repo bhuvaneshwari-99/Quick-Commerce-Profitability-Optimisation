@@ -15,8 +15,8 @@ The goal was to identify where losses are concentrated and explore whether chang
 | Orders analysed | 947,752 |
 | Orders flagged as loss-making | 92,592 |
 | Loss-making order rate | 9.77% |
-| Total negative contribution | ₹42.23 crore |
-| Baseline total contribution | ₹45.21 crore |
+| Total negative contribution | ₹42.23 L |
+| Baseline total contribution | ₹45.21 L |
 | Median break-even order value | ₹93.80 |
 
 The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹45.21 crore baseline contribution**. So the issue is not that the entire business is unprofitable. The concern is that nearly one in ten orders is loss-making, which creates an opportunity to improve order-level economics.
