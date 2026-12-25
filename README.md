@@ -129,9 +129,9 @@ I then compared three simulated pricing scenarios.
 
 | Scenario | Simulated contribution | Improvement over baseline |
 |---|---:|---:|
-| Current policy | ₹45.21 crore | — |
-| Low Value Fee | ₹45.71 crore | ₹49.21 lakh (+1.09%) |
-| Distance Based Fee | ₹46.19 crore | ₹98.02 lakh (+2.17%) |
+| Current policy | ₹45.21 L | — |
+| Low Value Fee | ₹45.71 L | ₹49.21 L (+1.09%) |
+| Distance Based Fee | ₹46.19 L | ₹98.02 L (+2.17%) |
 
 The distance-based scenario produces the largest simulated uplift. But this result needs to be interpreted carefully.
 
@@ -240,7 +240,7 @@ The main finding is that low-value orders and longer delivery distances deserve 
 
 My next step would be to document the exact pricing rules, test customer-response assumptions and validate the recommendations through an A/B test.
 
-**Built as an end-to-end data analytics portfolio project using Python, SQL and Power BI.**
+**Built as an end-to-end data analytics portfolio project using Python, SQL, and Power BI.**
 
 ---
 <p align="center"><i>If you found this project useful, please give it a ⭐</i></p>
