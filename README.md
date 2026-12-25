@@ -208,17 +208,8 @@ These limitations matter because the findings describe the supplied data. They s
 The Power BI dashboard is designed to help a reviewer move from the overall profitability picture to the segments that need attention.
 
 **Dashboard screenshots**
-<img width="1327" height="742" alt="Screenshot 2026-12-24 134944" src="https://github.com/user-attachments/assets/6b7f22e8-8665-4ad9-b63a-933767463332" />
+<img width="1327" height="742" alt="Screenshot 2026-12-25 115749" src="https://github.com/user-attachments/assets/25129d3c-b874-4157-88e1-1c9ec50b71a0" />
 
-| Finding                                                               | Business implication                                                                       |
-| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| Orders below ₹150 generate approximately ₹20 average loss per order.  | Evaluate minimum basket-value thresholds to improve profitability.                         |
-| Deliveries above 8 km incur approximately ₹121 average delivery cost. | Introduce distance-based delivery fees to control delivery costs.                          |
-| Profit contribution varies across platforms.                          | Compare platform-wise loss rates and average profit to identify underperforming platforms. |
-
-
-**"Why are all loss-making orders classified as Low Value Order, while Long Distance and Discounted show zero?"**
-"During my loss-driver analysis, I found that all recorded loss-making orders were assigned to the Low Value Order category. Rather than assuming that distance and discounts had no impact, I identified a need to validate the dataset's loss-driver classification logic and independently investigate the relationship between basket value, delivery cost, discounts, and profitability.
 
 Add the exported dashboard images to the repository's `screenshots` folder:
 
