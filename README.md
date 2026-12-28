@@ -7,7 +7,6 @@ I analysed 947,752 order records to understand how basket value, delivery distan
 The goal was to identify where losses are concentrated and explore whether changes to minimum basket values or delivery fees could improve contribution.
  
 ---
- 
 ## Project at a glance
  
 | Metric | Result |
