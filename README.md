@@ -23,13 +23,9 @@ The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹45
 *Note: Contribution here is a simplified measure calculated from the available fields. It is not company net profit.*
 
 
-<img width="1327" height="742" alt="Screenshot 2026-12-25 115749" src="https://github.com/user-attachments/assets/25129d3c-b874-4157-88e1-1c9ec50b71a0" />
-
-
-
 ## 1. Business problem
 
-Quick-commerce businesses need to balance order value, delivery distance and discounts.
+Quick-commerce businesses need to balance order value, delivery distance, and discounts.
  
 A small basket may not generate enough value to cover delivery and discount costs. Longer delivery distances can increase delivery costs, while discounts reduce the amount retained from an order.
  
@@ -56,7 +52,16 @@ The break-even calculation is:
  
 `Break-Even Order Value = Delivery_Cost + Discount_Amt`
  
-This assumes `Order_Value` is the amount before subtracting `Discount_Amt`. The calculation should be interpreted as a simplified contribution proxy because the dataset does not provide product cost, commissions, packaging or overhead expenses.
+This assumes `Order_Value` is the amount before subtracting `Discount_Amt`. The calculation should be interpreted as a simplified contribution proxy because the dataset does not provide product cost, commissions, packaging, or overhead expenses.
+
+
+
+
+<img width="1327" height="742" alt="Screenshot 2026-12-25 115749" src="https://github.com/user-attachments/assets/25129d3c-b874-4157-88e1-1c9ec50b71a0" />
+
+
+
+
 
 ## 3. Key findings
 
