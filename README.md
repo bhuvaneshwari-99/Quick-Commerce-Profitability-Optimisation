@@ -1,36 +1,37 @@
 # Quick-Commerce Profitability Analysis
-
+ 
 **Why are some quick-commerce orders losing money, even when customers are placing orders?**
-
+ 
 I analysed 947,752 order records to understand how basket value, delivery distance and discounts relate to order-level profitability. I used Python and SQL for the analysis and Power BI to present the findings.
-
+ 
 The goal was to identify where losses are concentrated and explore whether changes to minimum basket values or delivery fees could improve contribution.
-
+ 
 ---
-
+ 
 ## Project at a glance
-
+ 
 | Metric | Result |
 |---|---:|
 | Orders analysed | 947,752 |
 | Orders flagged as loss-making | 92,592 |
 | Loss-making order rate | 9.77% |
-| Total negative contribution | ₹452.13M (₹452.13M (₹45.21 crore)) |
-| Baseline total contribution | ₹45.21M(₹45.21 L)  |
+| Total negative contribution | ₹4.22M (₹42.23 lakh) |
+| Baseline total contribution | ₹452.13M (₹45.21 crore) |
 | Median break-even order value | ₹93.80 |
-
-The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹452.13M (₹45.21 crore) baseline contribution**. So the issue is not that the entire business is unprofitable. The concern is that nearly one in ten orders is loss-making, which creates an opportunity to improve order-level economics.
-
+ 
+The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹45.21 crore baseline contribution**. So the issue is not that the entire business is unprofitable. The concern is that nearly one in ten orders is loss-making, which creates an opportunity to improve order-level economics.
+ 
 *Note: Contribution here is a simplified measure calculated from the available fields. It is not company net profit.*
+
 
 ## 1. Business problem
 
-Quick-commerce businesses need to balance order value, delivery distance, and discounts.
-
+Quick-commerce businesses need to balance order value, delivery distance and discounts.
+ 
 A small basket may not generate enough value to cover delivery and discount costs. Longer delivery distances can increase delivery costs, while discounts reduce the amount retained from an order.
-
+ 
 The business questions I explored were:
-
+ 
 - How many orders have negative contribution?
 - How does the loss rate vary across basket values and delivery distances?
 - Do loss rates differ across cities and platforms?
@@ -39,19 +40,19 @@ The business questions I explored were:
 ## 2. Dataset and calculation
 
 The analysis uses 947,752 order records with 20 columns, including order value, distance, delivery cost, discount amount, company, city and the supplied loss indicators.
-
+ 
 The dataset already contains `In_Loss` and `Loss_Driver`. I used these as existing fields for segmentation and validation rather than presenting them as variables independently discovered by the analysis.
 
 ### Contribution calculation
 
 For this project, I used:
-
+ 
 `Profit = Order_Value - Delivery_Cost - Discount_Amt`
-
+ 
 The break-even calculation is:
-
+ 
 `Break-Even Order Value = Delivery_Cost + Discount_Amt`
-
+ 
 This assumes `Order_Value` is the amount before subtracting `Discount_Amt`. The calculation should be interpreted as a simplified contribution proxy because the dataset does not provide product cost, commissions, packaging or overhead expenses.
 
 ## 3. Key findings
@@ -122,39 +123,42 @@ JioMart has the highest loss rate at 10.81%, while Swiggy Instamart has the lowe
 The gap is relatively small. I would not treat it as proof that one platform operates better than another. Differences in order mix, city coverage and distance could contribute to the result.
 
 ## 4. Break-even analysis and pricing scenarios
+ 
 I calculated the break-even order value using delivery cost and discount amount. The median break-even value across all orders is ₹93.80.
-
+ 
 I then compared three simulated pricing scenarios.
-
-Scenario	Simulated contribution	Improvement over baseline
-Current policy	₹45.21 crore	—
-Small-order fee: ₹20 below ₹299	₹45.71 crore	₹49.21 lakh (+1.09%)
-Distance fee: ₹10 for 5–10 km, ₹20 above 10 km	₹46.19 crore	₹98.02 lakh (+2.17%)
-
+ 
+| Scenario | Simulated contribution | Improvement over baseline |
+|---|---:|---:|
+| Current policy | ₹45.21 crore | — |
+| Small-order fee: ₹20 below ₹299 | ₹45.71 crore | ₹49.21 lakh (+1.09%) |
+| Distance fee: ₹10 for 5–10 km, ₹20 above 10 km | ₹46.19 crore | ₹98.02 lakh (+2.17%) |
+ 
 The distance-based scenario produces the largest simulated uplift. But this result needs to be interpreted carefully.
-
+ 
 The simulated gains are larger than the ₹42.23 lakh of negative contribution in the baseline. That means the uplift cannot be described simply as losses avoided. Additional fee revenue is likely a major part of the result.
-
+ 
 The distance fee raises more, but it also charges many orders that are already profitable.
-
+ 
 ### What the simulation does not include
-
+ 
 The current comparison does not establish how customers would respond to the fees. It does not account for customers reducing order frequency, abandoning orders or changing basket sizes.
-
+ 
 For that reason, the results are **zero-elasticity scenario estimates**, not a forecast of actual business performance.
-
-A proper sensitivity analysis needs the exact fee rules and a defined order-drop assumption. I have not treated an unsupported order-drop threshold as a measured result.
+ 
+The next analysis is to test how much order drop-off each fee can absorb before the gain disappears.
 
 ## 5. Business recommendations
 
 Based on the analysis, I would investigate three areas:
-
+Based on the analysis, I would investigate three areas:
+ 
 1. **Test a minimum basket or small-order fee.** Orders below ₹150 represent 14.3% of the dataset, and 68.3% of those orders are flagged as loss-making. A controlled test could measure whether a minimum basket or fee improves contribution without causing too many customers to leave.
-
+ 
 2. **Review long-distance orders.** The 8+ km segment has a 12.55% loss rate and a median delivery cost of ₹121. A distance-based fee is worth testing, but the fee should be evaluated against customer response and order retention.
-
+ 
 3. **Investigate city-level differences.** Haridwar and Jaipur have higher loss rates than the other cities. I would compare their basket values, delivery distances, and discount patterns before proposing local pricing changes.
-
+ 
 These are testable recommendations, not claims that a particular policy has already been proven to work.
 
 ## 6. Tools and approach
@@ -168,8 +172,9 @@ These are testable recommendations, not claims that a particular policy has alre
 | Analysis | Grouped comparisons, break-even analysis, descriptive statistics |
 | Business evaluation | Pricing scenario comparison |
 
-### Analysis workflow
 
+### Analysis workflow
+ 
 1. Loaded and inspected the order-level dataset.
 2. Checked missing values, duplicate order IDs and column consistency.
 3. Reviewed the supplied loss indicators against the calculated contribution.
@@ -182,11 +187,11 @@ These are testable recommendations, not claims that a particular policy has alre
 ## 7. Statistical and machine learning considerations
 
 I considered statistical testing as part of the analysis, but a large sample size alone does not make a result useful.
-
+ 
 For example, comparing order value between loss-making and profitable groups is not an independent explanation of profitability because order value is already part of the loss calculation. I therefore would not use that comparison as evidence of a separate business driver.
-
+ 
 The dataset also contains a pre-existing loss label. A classification model using variables that directly determine that label risks learning the calculation rather than predicting future losses.
-
+ 
 For that reason, I have kept the Logistic Regression work out of the main business conclusions. A stronger future model would predict an outcome that is not directly calculated from the same input fields, using information genuinely available before the outcome occurs.
 
 ## 8. Data limitations
@@ -197,8 +202,8 @@ For that reason, I have kept the Logistic Regression work out of the main busine
 - Product cost, commission and overhead data are not available.
 - The perfect distance-to-delivery-cost relationship suggests the cost data may be formula-driven or modelled.
 - Nine records have a mismatch between the supplied loss flag and calculated negative contribution.
-- The exact source URL and whether the dataset is synthetic or real-world should be verified and documented alongside the dataset.
-
+- It is not confirmed whether the data is real-world or synthetic. See `data_source/` for dataset details.
+ 
 These limitations matter because the findings describe the supplied data. They should not automatically be generalised to every quick-commerce business.
 
 ## 9. Dashboard
@@ -208,17 +213,8 @@ The Power BI dashboard is designed to help a reviewer move from the overall prof
 **Dashboard screenshots**
 <img width="1327" height="742" alt="Screenshot 2026-12-25 115749" src="https://github.com/user-attachments/assets/25129d3c-b874-4157-88e1-1c9ec50b71a0" />
 
-
-Add the exported dashboard images to the repository's `screenshots` folder:
-
-- Executive overview
-- Profitability by distance and order value
-- City and platform comparison
-- Pricing scenario comparison
-
 ## 10. Repository contents
 
-10. Repository contents
 Folder	Contents
 data_source/	Dataset details
 notebook/	Python analysis
@@ -231,10 +227,10 @@ recommendations/	Business recommendations
 
 This project helped me look beyond total revenue and examine what happens at the individual order level.
 The main finding is that low-value orders and longer delivery distances deserve closer attention, but the pricing simulation is not enough to prove that introducing a fee will improve real-world profitability.
-
-My next step would be to document the exact pricing rules, test customer-response assumptions and validate the recommendations through an A/B test.
-
-**Built as an end-to-end data analytics portfolio project using Python, SQL, and Power BI.**
-
+ 
+My next step would be to test customer-response assumptions and validate the recommendations through an A/B test.
+ 
+**Built as an end-to-end data analytics portfolio project using Python, Databricks SQL and Power BI.**
+ 
 ---
 <p align="center"><i>If you found this project useful, please give it a ⭐</i></p>
