@@ -19,8 +19,6 @@ ipykernel
 sqlalchemy
 psycopg2-binary
 
-# Dashboard / application
-streamlit
 
 # Excel support
 openpyxl
