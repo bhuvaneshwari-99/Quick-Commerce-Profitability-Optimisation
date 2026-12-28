@@ -23,6 +23,10 @@ The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹45
 *Note: Contribution here is a simplified measure calculated from the available fields. It is not company net profit.*
 
 
+<img width="1327" height="742" alt="Screenshot 2026-12-25 115749" src="https://github.com/user-attachments/assets/25129d3c-b874-4157-88e1-1c9ec50b71a0" />
+
+
+
 ## 1. Business problem
 
 Quick-commerce businesses need to balance order value, delivery distance and discounts.
