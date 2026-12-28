@@ -16,7 +16,7 @@ The goal was to identify where losses are concentrated and explore whether chang
 | Orders flagged as loss-making | 92,592 |
 | Loss-making order rate | 9.77% |
 | Total negative contribution | ₹452.13M (₹452.13M (₹45.21 crore)) |
-| Baseline total contribution | ₹45.21M(₹45.21 crore)  |
+| Baseline total contribution | ₹45.21M(₹45.21 L)  |
 | Median break-even order value | ₹93.80 |
 
 The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹452.13M (₹45.21 crore) baseline contribution**. So the issue is not that the entire business is unprofitable. The concern is that nearly one in ten orders is loss-making, which creates an opportunity to improve order-level economics.
@@ -25,7 +25,7 @@ The ₹42.23 lakh in negative contribution is approximately **0.93% of the ₹45
 
 ## 1. Business problem
 
-Quick-commerce businesses need to balance order value, delivery distance and discounts.
+Quick-commerce businesses need to balance order value, delivery distance, and discounts.
 
 A small basket may not generate enough value to cover delivery and discount costs. Longer delivery distances can increase delivery costs, while discounts reduce the amount retained from an order.
 
@@ -117,27 +117,25 @@ However, city-level differences alone do not tell us why the losses occur. Baske
 | Blinkit | 9.39% |
 | Swiggy Instamart | 9.21% |
 
-Jio Mart has the highest loss rate at 10.81%, while Swiggy Instamart has the lowest at 9.21%.
+JioMart has the highest loss rate at 10.81%, while Swiggy Instamart has the lowest at 9.21%.
 
 The gap is relatively small. I would not treat it as proof that one platform operates better than another. Differences in order mix, city coverage and distance could contribute to the result.
 
 ## 4. Break-even analysis and pricing scenarios
-
 I calculated the break-even order value using delivery cost and discount amount. The median break-even value across all orders is ₹93.80.
 
 I then compared three simulated pricing scenarios.
 
-| Scenario | Simulated contribution | Improvement over baseline |
-|---|---:|---:|
-| Current policy | ₹452.13M (₹45.21 crore) | — |
-| Low Value Fee | ₹45.71 L | ₹49.21 L (+1.09%) |
-| Distance Based Fee | ₹46.19 L | ₹98.02 L (+2.17%) |
+Scenario	Simulated contribution	Improvement over baseline
+Current policy	₹45.21 crore	—
+Small-order fee: ₹20 below ₹299	₹45.71 crore	₹49.21 lakh (+1.09%)
+Distance fee: ₹10 for 5–10 km, ₹20 above 10 km	₹46.19 crore	₹98.02 lakh (+2.17%)
 
 The distance-based scenario produces the largest simulated uplift. But this result needs to be interpreted carefully.
 
 The simulated gains are larger than the ₹42.23 lakh of negative contribution in the baseline. That means the uplift cannot be described simply as losses avoided. Additional fee revenue is likely a major part of the result.
 
-The scenario comparison also needs documented fee levels and rules before it can support a real pricing recommendation.
+The distance fee raises more, but it also charges many orders that are already profitable.
 
 ### What the simulation does not include
 
@@ -155,7 +153,7 @@ Based on the analysis, I would investigate three areas:
 
 2. **Review long-distance orders.** The 8+ km segment has a 12.55% loss rate and a median delivery cost of ₹121. A distance-based fee is worth testing, but the fee should be evaluated against customer response and order retention.
 
-3. **Investigate city-level differences.** Haridwar and Jaipur have higher loss rates than the other cities. I would compare their basket values, delivery distances and discount patterns before proposing local pricing changes.
+3. **Investigate city-level differences.** Haridwar and Jaipur have higher loss rates than the other cities. I would compare their basket values, delivery distances, and discount patterns before proposing local pricing changes.
 
 These are testable recommendations, not claims that a particular policy has already been proven to work.
 
@@ -164,7 +162,7 @@ These are testable recommendations, not claims that a particular policy has alre
 | Area | Tools / methods |
 |---|---|
 | Data analysis | Python, Pandas, NumPy |
-| Querying | SQL, PostgreSQL |
+| Querying | SQL, Databricks SQL |
 | Visualisation | Power BI |
 | Data preparation | Cleaning, validation, feature calculations |
 | Analysis | Grouped comparisons, break-even analysis, descriptive statistics |
@@ -220,9 +218,14 @@ Add the exported dashboard images to the repository's `screenshots` folder:
 
 ## 10. Repository contents
 
-The repository should contain the analysis notebooks, SQL queries, pricing scenario output and Power BI dashboard files used to reproduce the work.
-
-The exact filenames and execution steps should match the files committed to this repository. The dataset source and any usage restrictions should also be documented before sharing the raw data.
+10. Repository contents
+Folder	Contents
+data_source/	Dataset details
+notebook/	Python analysis
+databricks_sql/	SQL queries
+dashboard/	Power BI dashboard
+outputs/	Analysis outputs
+recommendations/	Business recommendations
 
 ## Conclusion
 
